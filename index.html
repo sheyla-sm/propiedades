@@ -1,0 +1,380 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Propiedades de Texto en CSS</title>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap');
+
+body{
+font-family:'Poppins', sans-serif;
+margin:0;
+padding:40px;
+background:linear-gradient(135deg,#e0e7ff,#f3e8ff);
+color:#333;
+}
+
+/* TITULO */
+
+h1{
+text-align:center;
+font-size:3rem;
+color:#6b21a8;
+margin-bottom:30px;
+}
+
+/* SUBTEMAS */
+
+.subtema{
+font-size:1.8rem;
+color:#7c3aed;
+margin-bottom:15px;
+display:inline-block;
+border-bottom:3px solid transparent;
+transition:0.3s;
+cursor:pointer;
+}
+
+.subtema:hover{
+border-bottom:3px solid #c084fc;
+}
+
+/* TARJETAS */
+
+.card{
+background:white;
+padding:25px;
+margin:30px 0;
+border-radius:15px;
+box-shadow:0 8px 20px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-6px);
+box-shadow:0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* EJEMPLOS */
+
+.ejemplo{
+margin-top:10px;
+padding:12px;
+background:#faf5ff;
+border-left:5px solid #7c3aed;
+border-radius:6px;
+font-size:1.1rem;
+}
+
+/* IMAGENES MAS PEQUEÑAS */
+
+.zoom-container{
+overflow:hidden;
+border-radius:12px;
+margin-top:20px;
+width:250px;
+box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+.zoom-container img{
+width:100%;
+transition:transform 0.4s ease;
+}
+
+.zoom-container:hover img{
+transform:scale(1.2);
+}
+
+/* TABLA */
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:30px;
+background:white;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+th{
+background:#7c3aed;
+color:white;
+padding:15px;
+}
+
+td{
+padding:15px;
+border-bottom:1px solid #ddd;
+}
+
+tr:hover{
+background:#f3e8ff;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Propiedades de Texto en CSS</h1>
+
+<!-- COLOR -->
+
+<div class="card">
+<div class="subtema">Color</div>
+
+<div class="ejemplo" style="color:#7c3aed;">
+Texto con color usando la propiedad color
+</div>
+
+</div>
+
+
+<!-- TEXT ALIGN -->
+
+<div class="card">
+<div class="subtema">Text Align</div>
+
+<div class="ejemplo" style="text-align:left;">
+Texto alineado a la izquierda
+</div>
+
+<div class="ejemplo" style="text-align:center;">
+Texto centrado
+</div>
+
+<div class="ejemplo" style="text-align:right;">
+Texto alineado a la derecha
+</div>
+
+<div class="ejemplo" style="text-align:justify;">
+Texto justificado para ocupar todo el ancho del contenedor y mejorar la presentación del párrafo.
+</div>
+
+</div>
+
+
+<!-- TEXT DECORATION -->
+
+<div class="card">
+<div class="subtema">Text Decoration</div>
+
+<div class="ejemplo" style="text-decoration:underline;">
+Texto subrayado
+</div>
+
+<div class="ejemplo" style="text-decoration:line-through;">
+Texto tachado
+</div>
+
+<div class="ejemplo" style="text-decoration:overline;">
+Texto con línea superior
+</div>
+
+<div class="zoom-container">
+<img src="css.jpg">
+</div>
+
+</div>
+
+
+<!-- TEXT TRANSFORM -->
+
+<div class="card">
+<div class="subtema">Text Transform</div>
+
+<div class="ejemplo" style="text-transform:uppercase;">
+texto en mayúsculas
+</div>
+
+<div class="ejemplo" style="text-transform:lowercase;">
+TEXTO EN MINÚSCULAS
+</div>
+
+<div class="ejemplo" style="text-transform:capitalize;">
+texto capitalizado
+</div>
+
+<div class="zoom-container">
+<img src="codigo.png">
+</div>
+
+</div>
+
+
+<!-- LETTER SPACING -->
+
+<div class="card">
+<div class="subtema">Letter Spacing</div>
+
+<div class="ejemplo" style="letter-spacing:5px;">
+Espacio entre letras
+</div>
+
+</div>
+
+
+<!-- WORD SPACING -->
+
+<div class="card">
+<div class="subtema">Word Spacing</div>
+
+<div class="ejemplo" style="word-spacing:12px;">
+Espacio entre palabras
+</div>
+
+</div>
+
+
+<!-- LINE HEIGHT -->
+
+<div class="card">
+<div class="subtema">Line Height</div>
+
+<div class="ejemplo" style="line-height:2;">
+Este texto tiene mayor espacio entre líneas usando la propiedad line-height.
+</div>
+
+</div>
+
+
+<!-- FONT STYLE -->
+
+<div class="card">
+<div class="subtema">Font Style</div>
+
+<div class="ejemplo" style="font-style:italic;">
+Texto en cursiva
+</div>
+
+</div>
+
+
+<!-- FONT WEIGHT -->
+
+<div class="card">
+<div class="subtema">Font Weight</div>
+
+<div class="ejemplo" style="font-weight:bold;">
+Texto en negrita
+</div>
+
+</div>
+
+
+<!-- FONT SIZE -->
+
+<div class="card">
+<div class="subtema">Font Size</div>
+
+<div class="ejemplo" style="font-size:26px;">
+Texto con tamaño grande
+</div>
+
+</div>
+
+
+<!-- FONT FAMILY -->
+
+<div class="card">
+<div class="subtema">Font Family</div>
+
+<div class="ejemplo" style="font-family:Courier;">
+Texto con fuente Courier
+</div>
+
+</div>
+
+
+<!-- TEXT SHADOW -->
+
+<div class="card">
+<div class="subtema">Text Shadow</div>
+
+<div class="ejemplo" style="text-shadow:2px 2px 5px gray;">
+Texto con sombra
+</div>
+
+<div class="zoom-container">
+<img src="terminal.png">
+</div>
+
+</div>
+
+
+<!-- LISTA DESORDENADA -->
+
+<div class="card">
+<div class="subtema">Lista Desordenada</div>
+
+<ul>
+<li>color</li>
+<li>text-align</li>
+<li>text-decoration</li>
+<li>text-transform</li>
+<li>letter-spacing</li>
+<li>word-spacing</li>
+<li>line-height</li>
+</ul>
+
+</div>
+
+
+<!-- LISTA ORDENADA -->
+
+<div class="card">
+<div class="subtema">Lista Ordenada</div>
+
+<ol>
+<li>Diseñar páginas web</li>
+<li>Mejorar la lectura</li>
+<li>Organizar contenido</li>
+<li>Aplicar estilos visuales</li>
+</ol>
+
+</div>
+
+
+<h2 class="subtema">Ejemplos del Efecto Mandela</h2>
+
+<table>
+
+<tr>
+<th>Ejemplo</th>
+<th>Recuerdo común</th>
+<th>Realidad</th>
+</tr>
+
+<tr>
+<td>Pikachu</td>
+<td>Cola con punta negra</td>
+<td>Cola completamente amarilla</td>
+</tr>
+
+<tr>
+<td>Star Wars</td>
+<td>"Luke, yo soy tu padre"</td>
+<td>"No, yo soy tu padre"</td>
+</tr>
+
+<tr>
+<td>KitKat</td>
+<td>Kit-Kat</td>
+<td>KitKat</td>
+</tr>
+
+<tr>
+<td>Monopoly</td>
+<td>Personaje con monóculo</td>
+<td>No tiene monóculo</td>
+</tr>
+
+</table>
+
+</body>
+</html>
